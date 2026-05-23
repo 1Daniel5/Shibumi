@@ -1,0 +1,227 @@
+/*
+   index.css - global styles for whole site
+   
+   These apply everywhere.
+   Like the base styling.
+*/
+
+/* CSS VARIABLES*/
+/* Variables set colors and values once, use everywhere.
+   Change main color here! */
+:root {
+  --color-primary: #8b6d4b;        /* Main brown/gold */
+  --color-primary-dark: #6d5639;   /* Darker for hover */
+  --color-text: #333;              /* Main text (dark gray) */
+  --color-text-light: #696969;     /* Light text for desc */
+  --color-bg: #fff;              /* White bg */
+  --color-bg-light: #fafafa;       /* Light gray bg */
+  --color-bg-cream: #f7f5f3;       /* Cream bg */
+  --color-dark: #423d3f;           /* Dark brown for dark parts */
+  --font-serif: 'DM Serif Display', Georgia, serif;  /* Fancy font for titles */
+  --font-sans: 'Libre Franklin', -apple-system, BlinkMacSystemFont, sans-serif; /* Clean font for body text */
+  --transition: all 0.3s cubic-bezier(0.33, 1, 0.68, 1); /* Smooth animation */
+  --shadow: 0 4px 20px rgba(0,0,0,0.08);  /* Light shadow */
+  --shadow-lg: 0 10px 40px rgba(0,0,0,0.12); /* Bigger shadow */
+}
+
+/* RESET & BASE STYLES*/
+/* These remove default browser styles so we start with a clean slate */
+*, *::before, *::after {
+  box-sizing: border-box;  /* Makes padding not add to element width */
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;  /* Smooth scrolling when clicking links */
+}
+
+body {
+  font-family: var(--font-sans);  /* Use our clean font */
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-text);
+  background: var(--color-bg);
+  overflow-x: hidden;  /* Prevent horizontal scrolling */
+}
+
+img {
+  max-width: 100%;  /* Images never get wider than their container */
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;  /* Links use the parent's color */
+  text-decoration: none;  /* Remove underline */
+}
+
+button {
+  font-family: inherit;  /* Buttons use our font */
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.icon {
+  width: 1.25em;
+  height: 1.25em;
+  display: inline-flex;
+  vertical-align: middle;
+}
+
+.icon.social-icon {
+  width: 1.1em;
+  height: 1.1em;
+}
+
+.icon.nav-icon {
+  width: 1.2em;
+  height: 1.2em;
+}
+
+.icon.cart-close-icon,
+.icon.cart-item-remove-icon {
+  width: 1em;
+  height: 1em;
+}
+
+/* UTILITY CLASSES*/
+/* Small reusable styles we can add to any element */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;      /* Center the container */
+  padding: 0 1.5rem;   /* Add side padding */
+}
+
+.section-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 5vw, 3rem);  /* Responsive font size */
+  line-height: 1.2;
+  color: var(--color-text);
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: var(--transition);
+  border-radius: 0;
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--color-primary-dark);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: white;
+  border: 1px solid rgba(255,255,255,0.5);
+}
+
+.btn-secondary:hover {
+  background: white;
+  color: var(--color-text);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-primary);
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+/* Arrow icon using CSS borders (no SVG needed!) */
+.link-arrow .arrow-icon {
+  display: inline-block;
+  width: 0;
+  height: 0;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 8px solid currentColor;
+  transition: var(--transition);
+}
+
+.link-arrow:hover .arrow-icon {
+  transform: translateX(4px);  /* Arrow moves right on hover */
+}
+
+/* SCROLL ANIMATIONS*/
+/* Elements start invisible and slide up when they come into view */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RESPONSIVE STYLES*/
+/* These styles only apply on screens wider than 768px (tablets and up) */
+@media (min-width: 768px) {
+  .products-grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+
+  .blog-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+
+  .footer-grid {
+    grid-template-columns: 2fr 3fr 2fr !important;
+  }
+}
+
+/* Mobile styles (screens smaller than 768px) */
+@media (max-width: 767px) {
+  .stats {
+    grid-template-columns: 1fr !important;
+  }
+
+  .stat {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 1.5rem;
+  }
+
+  .stat:last-child {
+    border-bottom: none;
+  }
+}
