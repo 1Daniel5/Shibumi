@@ -10,7 +10,7 @@ function Process() {
       <div className="process-grid">
         {/* Left: Image of the pottery studio */}
         <div className="process-image">
-          <img src="/images/video-bg.jpg" alt="Pottery studio" />
+          <img src="./images/video-bg.jpg" alt="Pottery studio" />
         </div>
 
         {/* Right: Text content */}

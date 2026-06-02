@@ -10,14 +10,14 @@ import { useState } from 'react';
 // PRODUCT DATA// This is our "database" of products.
 // Each product is an OBJECT with properties: id, name, price, category, image
 const productsData = [
-  { id: 1, name: 'Hana Tea Bowl', price: 68, category: 'tea', image: '/images/product-1.jpg' },
-  { id: 2, name: 'Kaze Ceramic Vase', price: 124, category: 'vases', image: '/images/product-2.jpg' },
-  { id: 3, name: 'Tsuki Dinner Plate', price: 45, category: 'tableware', image: '/images/product-3.jpg' },
-  { id: 4, name: 'Yama Coffee Mug', price: 38, category: 'kitchen', image: '/images/product-4.jpg' },
-  { id: 5, name: 'Sakura Bud Vase', price: 52, category: 'vases', image: '/images/product-5.jpg' },
-  { id: 6, name: 'Mizu Serving Bowl', price: 89, category: 'tableware', image: '/images/product-6.jpg' },
-  { id: 7, name: 'Asa Pour-Over Dripper', price: 76, category: 'kitchen', image: '/images/product-7.jpg' },
-  { id: 8, name: 'En Condiment Set', price: 58, category: 'tableware', image: '/images/product-8.jpg' },
+  { id: 1, name: 'Hana Tea Bowl', price: 68, category: 'tea', image: './images/product-1.jpg' },
+  { id: 2, name: 'Kaze Ceramic Vase', price: 124, category: 'vases', image: './images/product-2.jpg' },
+  { id: 3, name: 'Tsuki Dinner Plate', price: 45, category: 'tableware', image: './images/product-3.jpg' },
+  { id: 4, name: 'Yama Coffee Mug', price: 38, category: 'kitchen', image: './images/product-4.jpg' },
+  { id: 5, name: 'Sakura Bud Vase', price: 52, category: 'vases', image: './images/product-5.jpg' },
+  { id: 6, name: 'Mizu Serving Bowl', price: 89, category: 'tableware', image: './images/product-6.jpg' },
+  { id: 7, name: 'Asa Pour-Over Dripper', price: 76, category: 'kitchen', image: './images/product-7.jpg' },
+  { id: 8, name: 'En Condiment Set', price: 58, category: 'tableware', image: './images/product-8.jpg' },
 ];
 
 // Filter categories

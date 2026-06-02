@@ -8,7 +8,7 @@ function About() {
       {/* First row: Image left, text right */}
       <div className="about-section">
         <div className="about-image">
-          <img src="/images/about-1.jpg" alt="Master potter at work" />
+          <img src="./images/about-1.jpg" alt="Master potter at work" />
         </div>
         <div className="about-content">
           <span className="section-tag">Our Heritage</span>
@@ -32,7 +32,7 @@ function About() {
       {/* Second row: Quote left, image right (reversed) */}
       <div className="about-section about-section-reverse">
         <div className="about-image">
-          <img src="/images/about-2.jpg" alt="Glazing process" />
+          <img src="./images/about-2.jpg" alt="Glazing process" />
         </div>
         <div className="about-content about-content-quote">
           <span className="section-tag">Our Philosophy</span>

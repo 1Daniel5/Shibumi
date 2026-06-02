@@ -37,7 +37,7 @@ function Contact() {
     <section className="contact" id="contact">
       {/* Background image with overlay */}
       <div className="contact-bg">
-        <img src="/images/contact-bg.jpg" alt="" />
+        <img src="./images/contact-bg.jpg" alt="" />
       </div>
       <div className="contact-overlay" />
 

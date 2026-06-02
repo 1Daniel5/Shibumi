@@ -77,10 +77,10 @@ function Subhero() {
           {/* Right side: Overlapping images */}
           <div className="subhero-images">
             <div className="subhero-img subhero-img-1">
-              <img src="/images/subhero-1.jpg" alt="Artisan shaping clay" />
+              <img src="./images/subhero-1.jpg" alt="Artisan shaping clay" />
             </div>
             <div className="subhero-img subhero-img-2">
-              <img src="/images/subhero-2.jpg" alt="Collection of ceramic pieces" />
+              <img src="./images/subhero-2.jpg" alt="Collection of ceramic pieces" />
             </div>
             {/* Decorative elements */}
             <div className="subhero-decor" />

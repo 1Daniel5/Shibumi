@@ -5,19 +5,19 @@
 // Blog post data
 const blogPosts = [
   {
-    image: '/images/blog-1.jpg',
+    image: './images/blog-1.jpg',
     date: 'March 15, 2026',
     title: 'The Art of Japanese Tea Ceremony',
     excerpt: 'Discover the centuries-old tradition of chanoyu and how the right ceramics can transform your tea ritual into a meditation practice.',
   },
   {
-    image: '/images/blog-2.jpg',
+    image: './images/blog-2.jpg',
     date: 'February 28, 2026',
     title: 'Behind the Kiln: A Day with Master Potter Tanaka',
     excerpt: "Join us as we spend a day with Tanaka-san, one of Shigaraki's most respected potters, and witness the magic of the firing process.",
   },
   {
-    image: '/images/blog-3.jpg',
+    image: './images/blog-3.jpg',
     date: 'February 10, 2026',
     title: 'Styling Your Home with Wabi-Sabi Principles',
     excerpt: 'Learn how to embrace imperfection and create a home that celebrates authenticity, natural materials, and mindful living.',

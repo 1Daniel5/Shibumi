@@ -22,7 +22,7 @@ function FullscreenMenu({ isOpen, onClose }) {
     <div className={`fullscreen-menu ${isOpen ? 'active' : ''}`}>
       {/* Background image on the right half */}
       <div className="menu-bg">
-        <img src="/images/menu-bg.jpg" alt="" />
+        <img src="./images/menu-bg.jpg" alt="" />
       </div>
 
       {/* Content on the left half */}

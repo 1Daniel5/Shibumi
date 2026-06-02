@@ -28,7 +28,7 @@ function Hero() {
     <section className="hero" id="hero">
       {/* Background image */}
       <div className="hero-bg">
-        <img src="/images/hero-bg.jpg" alt="" />
+        <img src="./images/hero-bg.jpg" alt="" />
       </div>
 
       {/* Dark overlay to make text readable */}
