@@ -61,11 +61,11 @@ function Contact() {
               </div>
               <div className="contact-item">
                 <span className="contact-label">Email Us</span>
-                <span className="contact-value">hello@shibumistudio.com</span>
+                <span className="contact-value">agonod20@gmail.com</span>
               </div>
               <div className="contact-item">
                 <span className="contact-label">Call Us</span>
-                <span className="contact-value">+81 748-XX-XXXX</span>
+                <span className="contact-value">+234 091 60 915 777</span>
               </div>
             </div>
           </div>

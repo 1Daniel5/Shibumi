@@ -4,7 +4,7 @@
 // This slides in from the right when you click the hamburger menu.
 // It covers the entire screen with links.
 
-import { InstagramIcon, FacebookIcon, TwitterIcon } from './Icons.jsx';
+import { GitHubIcon, LinkedInIcon, UpworkIcon } from './Icons.jsx';
 
 function FullscreenMenu({ isOpen, onClose }) {
   // Array of menu items - makes it easy to add/remove links
@@ -52,14 +52,14 @@ function FullscreenMenu({ isOpen, onClose }) {
 
         {/* Social media icons */}
         <div className="menu-social">
-          <a href="#!" aria-label="Instagram">
-            <InstagramIcon className="icon social-icon" />
+          <a href="https://github.com/1Daniel5" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+            <GitHubIcon className="icon social-icon" />
           </a>
-          <a href="#!" aria-label="Facebook">
-            <FacebookIcon className="icon social-icon" />
+          <a href="https://www.linkedin.com/in/daniel-agono-05851a439" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+            <LinkedInIcon className="icon social-icon" />
           </a>
-          <a href="#!" aria-label="Twitter">
-            <TwitterIcon className="icon social-icon" />
+          <a href="https://www.upwork.com/freelancers/~0120b22cb036cd839c?mp_source=share" aria-label="Upwork" target="_blank" rel="noopener noreferrer">
+            <UpworkIcon className="icon social-icon" />
           </a>
         </div>
       </div>

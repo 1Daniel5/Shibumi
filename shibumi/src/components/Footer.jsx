@@ -5,7 +5,7 @@
 // and copyright info.
 
 import { useState } from 'react';
-import { InstagramIcon, FacebookIcon, TwitterIcon } from './Icons.jsx';
+import { GitHubIcon, LinkedInIcon, UpworkIcon } from './Icons.jsx';
 
 
 function Footer() {
@@ -31,14 +31,14 @@ function Footer() {
               Shigaraki, Japan.
             </p>
             <div className="footer-social">
-              <a href="#!" aria-label="Instagram">
-                <InstagramIcon className="icon social-icon" />
+              <a href="https://github.com/1Daniel5" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+                <GitHubIcon className="icon social-icon" />
               </a>
-              <a href="#!" aria-label="Facebook">
-                <FacebookIcon className="icon social-icon" />
+              <a href="https://www.linkedin.com/in/daniel-agono-05851a439" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                <LinkedInIcon className="icon social-icon" />
               </a>
-              <a href="#!" aria-label="Twitter">
-                <TwitterIcon className="icon social-icon" />
+              <a href="https://www.upwork.com/freelancers/~0120b22cb036cd839c?mp_source=share" aria-label="Upwork" target="_blank" rel="noopener noreferrer">
+                <UpworkIcon className="icon social-icon" />
               </a>
             </div>
           </div>
@@ -102,7 +102,7 @@ function Footer() {
 
         {/* Bottom bar */}
         <div className="footer-bottom">
-          <p>&copy; 2026 Shibumi Studio. All rights reserved.</p>
+          <p>&copy; 2026 Daniel.Dev. All rights reserved.</p>
           <div className="footer-legal">
             <a href="#!">Privacy Policy</a>
             <a href="#!">Terms of Service</a>
