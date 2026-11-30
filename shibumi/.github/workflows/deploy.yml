@@ -8,6 +8,8 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     
     steps:
       - uses: actions/checkout@v4
@@ -15,18 +17,20 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '18'
+          node-version: '22'
           cache: 'npm'
+          cache-dependency-path: shibumi/package-lock.json
       
       - name: Install dependencies
-        run: npm install
+        run: npm ci
+        working-directory: ./shibumi
       
       - name: Build
         run: npm run build
+        working-directory: ./shibumi
       
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
-          cname: # Add your custom domain here if you have one (e.g., example.com)
+          publish_dir: ./shibumi/dist
